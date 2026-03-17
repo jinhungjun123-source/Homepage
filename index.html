@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>프론트엔드 엔지니어 | 포트폴리오</title>
+    <meta name="description" content="복잡한 문제를 우아한 코드로 해결하는 프론트엔드 엔지니어의 포트폴리오입니다.">
+    <!-- Pretendard Font -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="blob-bg"></div>
+    <div class="blob-bg blob-2"></div>
+    
+    <!-- Navigation -->
+    <nav class="glass-nav" id="navbar">
+        <div class="nav-content">
+            <div class="logo">Dev.Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <span class="badge">Open to Work</span>
+                <h1 class="hero-title">
+                    복잡한 문제를<br>
+                    <span class="gradient-text">우아한 코드</span>로 해결하는<br>
+                    소프트웨어 엔지니어.
+                </h1>
+                <p class="hero-subtitle">사용자 중심의 사고와 모던 웹 기술로 뛰어난 제품을 만듭니다.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+                    <a href="#contact" class="btn btn-outline">커피챗 요청</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me <span class="gradient-text">& Philosophy</span></h2>
+                <div class="about-grid">
+                    <div class="glass-card about-card">
+                        <h3>문제 해결을 위한 엔지니어링</h3>
+                        <p>단순히 코드를 작성하는 것을 넘어, 비즈니스 요구사항을 이해하고 사용자에게 실질적인 가치를 제공하는 솔루션을 고민합니다. 기술은 목적이 아닌 도구라는 생각으로 개발에 임합니다.</p>
+                    </div>
+                    <div class="glass-card about-card">
+                        <h3>지속 가능한 코드와 아키텍처</h3>
+                        <p>새로운 기능 개발만큼이나 유지보수성을 중요하게 생각합니다. 읽기 쉬운 코드, 확장 가능한 아키텍처, 그리고 꼼꼼한 문서화를 통해 동료들과 시너지를 내는 것을 즐깁니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Tech <span class="gradient-text">Stack</span></h2>
+                <div class="skills-grid">
+                    <div class="glass-card skill-card">
+                        <div class="skill-icon">🎨</div>
+                        <h3>Frontend</h3>
+                        <div class="skill-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>React</span>
+                        </div>
+                    </div>
+                    <div class="glass-card skill-card">
+                        <div class="skill-icon">⚙️</div>
+                        <h3>Backend</h3>
+                        <div class="skill-tags">
+                            <span>Node.js</span>
+                            <span>Python</span>
+                            <span>MySQL</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                    <div class="glass-card skill-card">
+                        <div class="skill-icon">🛠️</div>
+                        <h3>Tools</h3>
+                        <div class="skill-tags">
+                            <span>Git / GitHub</span>
+                            <span>Figma</span>
+                            <span>Docker</span>
+                            <span>AWS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <div class="projects-grid">
+                    <div class="glass-card project-card">
+                        <div class="project-img-placeholder"></div>
+                        <div class="project-info">
+                            <h3>B2B SaaS 대시보드 구조 개선</h3>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>TypeScript</span>
+                                <span>Chart.js</span>
+                            </div>
+                            <p>복잡한 데이터 트리를 최적화하여 렌더링 속도를 30% 개선하고, 직관적인 시각화 위젯을 제공했습니다.</p>
+                            <a href="#" class="btn btn-outline btn-sm">상세 보기</a>
+                        </div>
+                    </div>
+                    <div class="glass-card project-card">
+                        <div class="project-img-placeholder"></div>
+                        <div class="project-info">
+                            <h3>에이전시 포트폴리오 템플릿</h3>
+                            <div class="project-tags">
+                                <span>Next.js</span>
+                                <span>Tailwind CSS</span>
+                                <span>Framer Motion</span>
+                            </div>
+                            <p>다양한 애니메이션과 반응형 레이아웃이 적용된 자체 프레임워크 기반의 템플릿 세트를 개발했습니다.</p>
+                            <a href="#" class="btn btn-outline btn-sm">상세 보기</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <div class="container">
+                <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card timeline-content">
+                            <span class="timeline-date">2023.01 - Present</span>
+                            <h3>프론트엔드 엔지니어</h3>
+                            <h4>(주)유니콘스타트업</h4>
+                            <p>오픈소스 기반 UI 라이브러리 개발 및 전사 서비스 공통화 진행. 프론트엔드 성능 최적화 리딩 및 주니어 멘토링 역할 수행.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card timeline-content">
+                            <span class="timeline-date">2021.03 - 2022.12</span>
+                            <h3>웹 퍼블리셔 / 프론트엔드 개발자</h3>
+                            <h4>디지털 에이전시 (주)크리에이티브</h4>
+                            <p>금융권, 이커머스 등 다양한 고객사의 반응형 웹사이트 구축(퍼블리싱) 및 인터랙티브 프로모션 페이지 개발.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container" style="text-align: center; max-width: 600px;">
+                <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+                <div class="glass-card">
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">새로운 도전을 기다립니다</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 2rem;">
+                        커피챗, 프로젝트 제안, 또는 채용 관련 문의 등 언제든 환영합니다.<br>
+                        메일을 남겨주시면 빠르게 회신드리겠습니다.
+                    </p>
+                    <a href="mailto:hello@example.com" class="btn btn-primary">이메일 보내기</a>
+                    
+                    <div style="margin-top: 3rem; display: flex; justify-content: center; gap: 1.5rem;">
+                        <a href="https://github.com" target="_blank" style="color: var(--text-secondary); text-decoration: none; font-size: 1.2rem;">GitHub</a>
+                        <a href="https://linkedin.com" target="_blank" style="color: var(--text-secondary); text-decoration: none; font-size: 1.2rem;">LinkedIn</a>
+                        <a href="#" target="_blank" style="color: var(--text-secondary); text-decoration: none; font-size: 1.2rem;">Blog</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
